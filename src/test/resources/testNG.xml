@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="Test Suite Jayjay">
+    <test name="Test Feature 1">
+        <classes>
+            <class name="testFeature1" />
+            <class name="testFeature2" />
+        </classes>
+    </test>
+</suite>
